@@ -1,23 +1,58 @@
+
 [
     {
         "id": 1,
-        "nome": "PixelNinja",
-        "email": "pixelninja@gz.com",
-        "senha": "123456",
-        "imagem": "./assets/pixelninja.png"
+        "nome": "ShadowPlayer",
+        "email": "shadowplayer@gz.com",
+        "senha": "gamer123",
+        "imagem": "https://api.dicebear.com/9.x/bottts/svg?seed=ShadowPlayer",
+        "jogoFavorito": "Minecraft",
+        "plataforma": "PC",
+        "nivel": "35",
+        "bio": "Explorador de mundos e construtor de grandes aventuras."
     },
     {
         "id": 2,
-        "nome": "MestreDoLag",
-        "email": "mestredolag@gz.com",
-        "senha": "654321",
-        "imagem": "./assets/mestredolag.png"
+        "nome": "CyberWolf",
+        "email": "cyberwolf@gz.com",
+        "senha": "wolf456",
+        "imagem": "https://api.dicebear.com/9.x/bottts/svg?seed=CyberWolf",
+        "jogoFavorito": "Valorant",
+        "plataforma": "PC",
+        "nivel": "48",
+        "bio": "Estrategista competitivo que adora partidas em equipe."
     },
     {
         "id": 3,
-        "nome": "BatataSuprema",
-        "email": "batatasuprema@gz.com",
-        "senha": "123abc",
-        "imagem": "./assets/batatasuprema.png"
+        "nome": "PixelMaster",
+        "email": "pixelmaster@gz.com",
+        "senha": "pixel789",
+        "imagem": "https://api.dicebear.com/9.x/bottts/svg?seed=PixelMaster",
+        "jogoFavorito": "Super Mario",
+        "plataforma": "Nintendo Switch",
+        "nivel": "27",
+        "bio": "Fã de jogos clássicos, plataformas e desafios."
+    },
+    {
+        "id": 4,
+        "nome": "DragonPlay",
+        "email": "dragonplay@gz.com",
+        "senha": "dragon123",
+        "imagem": "https://api.dicebear.com/9.x/bottts/svg?seed=DragonPlay",
+        "jogoFavorito": "Elden Ring",
+        "plataforma": "PlayStation 5",
+        "nivel": "62",
+        "bio": "Aventureiro de RPG que gosta de explorar universos fantásticos."
+    },
+    {
+        "id": 5,
+        "nome": "NexusGamer",
+        "email": "nexusgamer@gz.com",
+        "senha": "nexus789",
+        "imagem": "https://api.dicebear.com/9.x/bottts/svg?seed=NexusGamer",
+        "jogoFavorito": "Rocket League",
+        "plataforma": "Xbox",
+        "nivel": "41",
+        "bio": "Entusiasta de jogos competitivos, velocidade e diversão."
     }
 ]
